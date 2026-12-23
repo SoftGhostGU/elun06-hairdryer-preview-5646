@@ -1,0 +1,6 @@
+shot,start_frame,end_frame,fps,native_seconds,excerpt_start,excerpt_end,excerpt_frames,camera
+01,1,72,24,3,13,34,8,Hero reveal
+02,73,132,24,2.5,83,104,8,Nozzle and satin close-up
+03,133,180,24,2,137,158,8,Rear grille close-up
+04,181,216,24,1.5,182,203,8,Tactile control close-up
+05,217,288,24,3,264,285,8,Return orbit

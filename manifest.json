@@ -1,0 +1,144 @@
+{
+  "order": 5646,
+  "status": "bid sample only",
+  "native": {
+    "file": "ELUN06.blend",
+    "software": "Blender 4.3.2",
+    "seconds": 12,
+    "frames": 288,
+    "fps": 24,
+    "resolution": [
+      960,
+      540
+    ],
+    "bit_depth": 16,
+    "simulation": "not applicable material/light showcase; native keyframed camera and actual area light"
+  },
+  "preview": {
+    "type": "abridged five shot excerpt",
+    "duration": 5,
+    "fps": 8,
+    "resolution": [
+      480,
+      270
+    ],
+    "actual_rendered_frames": 40,
+    "distinct_frame_hashes": 40,
+    "source_frame_indices": [
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      83,
+      86,
+      89,
+      92,
+      95,
+      98,
+      101,
+      104,
+      137,
+      140,
+      143,
+      146,
+      149,
+      152,
+      155,
+      158,
+      182,
+      185,
+      188,
+      191,
+      194,
+      197,
+      200,
+      203,
+      264,
+      267,
+      270,
+      273,
+      276,
+      279,
+      282,
+      285
+    ],
+    "min_adjacent_luma_delta": 3.382577160493827,
+    "full_decode": "PASS",
+    "native_stills": 3,
+    "native_still_bit_depth": 16
+  },
+  "rights": {
+    "file": "RIGHTS.md",
+    "third_party_assets": []
+  },
+  "files": {
+    "ELUN06.blend": {
+      "sha256": "9d10077321d04dedfed3b578a48aeef22ee0c0114121f75b5410484d2208648e",
+      "bytes": 1942936
+    },
+    "build.py": {
+      "sha256": "04c5823ff0dca38f69daf5187785a71568f1bb53c74fdde5e7cf3ff8ba219ea7",
+      "bytes": 14472
+    },
+    "qa.py": {
+      "sha256": "d1fdbea18078c829dbb27d2f8f7c62b297bbcac5251934594a18e23ab0b2c62f",
+      "bytes": 4353
+    },
+    "render.py": {
+      "sha256": "76c91cb5df66fecdd992f926ad811ef02e11a32f170a6c2cb53e0b73eaaa86a1",
+      "bytes": 990
+    },
+    "package.py": {
+      "sha256": "bee82a8961ea2aa2225d3aa13b96a4f818512e2cf4672d4181cc28e8b8811d37",
+      "bytes": 4118
+    },
+    "README.md": {
+      "sha256": "708bec73f8ecc969e6e8021ed0ff7639cec0647d122776ae388147b6f1feba4a",
+      "bytes": 3255
+    },
+    "RIGHTS.md": {
+      "sha256": "7c4f1e72d3e6d6ae1c86d8c4a60a3bd82af57db88992c6ae4030c67ae3597a4b",
+      "bytes": 1483
+    },
+    "shotlist.csv": {
+      "sha256": "df01df3dd43095db67af22feca4f87bc50451d77a853e5eb017baf550e0210df",
+      "bytes": 318
+    },
+    "design/storyboard.svg": {
+      "sha256": "be2416e3e600550cdeb63f889c3be9a8bd2b9c996692c190de7e86702b47275b",
+      "bytes": 3170
+    },
+    "qa.json": {
+      "sha256": "594de598c1c14956a0b18d8437bc878599692c9910759e17d8f218516361e82e",
+      "bytes": 2828
+    },
+    "ELUN06-preview.mp4": {
+      "sha256": "67ecc94cb148dd3773faff2a00a85b31b1c435af7ad68ac4808b276fb5737a5d",
+      "bytes": 1099543
+    },
+    "ELUN06-stills.jpg": {
+      "sha256": "6c6e9f3715951333ae5a64033144348a72428195e46347dd71d190bc9f1fd088",
+      "bytes": 140994
+    },
+    "ELUN06-contact.jpg": {
+      "sha256": "4a12f0408922a534ef1dc78eb9f253fac25ec5b5e32b8d82a39422eb14cbfa6d",
+      "bytes": 981136
+    },
+    "stills/0036.png": {
+      "sha256": "764058bc99d88d1b1ba308c6faf7ff8d28ed1d8c22b4b791c6ad5f49265a5d3f",
+      "bytes": 2586420
+    },
+    "stills/0101.png": {
+      "sha256": "b61bb10af66bbef17399e62917187af6a7f23996c0b2083b5564a1ddac551c9f",
+      "bytes": 2277399
+    },
+    "stills/0154.png": {
+      "sha256": "b3802e7d51914533d42aaeb1bfa7c57c69c2f291900546ebfa67314e8fdfeb80",
+      "bytes": 2705145
+    }
+  }
+}

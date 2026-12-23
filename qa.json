@@ -1,0 +1,150 @@
+{
+  "order": 5646,
+  "software": "4.3.2",
+  "frames_checked": 288,
+  "projection_checks": 168132,
+  "product_objects": 145,
+  "mesh_objects": 44,
+  "curve_objects": 95,
+  "labels": 6,
+  "native_cameras": [
+    [
+      1,
+      72,
+      "CAM01 / hero reveal"
+    ],
+    [
+      73,
+      132,
+      "CAM02 / nozzle and satin close-up"
+    ],
+    [
+      133,
+      180,
+      "CAM03 / metallic rear grille close-up"
+    ],
+    [
+      181,
+      216,
+      "CAM04 / tactile control close-up"
+    ],
+    [
+      217,
+      288,
+      "CAM05 / return orbit"
+    ]
+  ],
+  "camera_deltas": {
+    "CAM01 / hero reveal": 5.714062281713672,
+    "CAM02 / nozzle and satin close-up": 0.7643951639648988,
+    "CAM03 / metallic rear grille close-up": 3.1344538156134467,
+    "CAM04 / tactile control close-up": 0.774919328221004,
+    "CAM05 / return orbit": 13.72207690939936
+  },
+  "camera_bounds_xyxy": {
+    "hero": [
+      0.06281688064336777,
+      0.010928225703537464,
+      0.9048639535903931,
+      0.9316884875297546
+    ],
+    "nozzle_detail": [
+      0.11371546238660812,
+      0.327162504196167,
+      0.9082062840461731,
+      0.6019540429115295
+    ],
+    "intake_detail": [
+      0.2065863162279129,
+      0.04388217255473137,
+      0.7640620470046997,
+      0.8998983502388
+    ],
+    "control_detail": [
+      0.4319753050804138,
+      0.03241332992911339,
+      0.6729930639266968,
+      0.8670885562896729
+    ]
+  },
+  "sweep_degrees": 574.9999984270147,
+  "minimum_sweep_aim_dot": 0.9999998658895493,
+  "sweep_energy_range": [
+    500.0,
+    1000.0
+  ],
+  "geometry_checks": {
+    "concentric_ribs": 6,
+    "radial_slats": 28,
+    "guide_vanes": 5,
+    "inner_hollow_aperture_half_extents_YZ": [
+      0.4790000021457672,
+      0.09200002670288088
+    ],
+    "outer_lip_half_extents_YZ": [
+      0.5580000281333923,
+      0.14400007247924806
+    ],
+    "scope": "visual concept, no airflow, heat, electrical or appliance safety claims"
+  },
+  "external_dependencies": [],
+  "failure_count": 0,
+  "failures": [],
+  "preview": {
+    "type": "abridged five shot excerpt",
+    "duration": 5,
+    "fps": 8,
+    "resolution": [
+      480,
+      270
+    ],
+    "actual_rendered_frames": 40,
+    "distinct_frame_hashes": 40,
+    "source_frame_indices": [
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      83,
+      86,
+      89,
+      92,
+      95,
+      98,
+      101,
+      104,
+      137,
+      140,
+      143,
+      146,
+      149,
+      152,
+      155,
+      158,
+      182,
+      185,
+      188,
+      191,
+      194,
+      197,
+      200,
+      203,
+      264,
+      267,
+      270,
+      273,
+      276,
+      279,
+      282,
+      285
+    ],
+    "min_adjacent_luma_delta": 3.382577160493827,
+    "full_decode": "PASS",
+    "native_stills": 3,
+    "native_still_bit_depth": 16
+  }
+}
